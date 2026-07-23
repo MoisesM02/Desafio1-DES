@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DesafioDES", "DesafioDES\DesafioDES.csproj", "{BFB0BBCC-A16D-47E7-B87A-2D5D140A6751}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BFB0BBCC-A16D-47E7-B87A-2D5D140A6751}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BFB0BBCC-A16D-47E7-B87A-2D5D140A6751}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BFB0BBCC-A16D-47E7-B87A-2D5D140A6751}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BFB0BBCC-A16D-47E7-B87A-2D5D140A6751}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
