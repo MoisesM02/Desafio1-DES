@@ -13,6 +13,5 @@ public class Departamento
     [Display(Name = "Descripción")]
     public string? Descripcion { get; set; } 
 
-    // Propiedad de navegación
     public ICollection<Empleado>? Empleados { get; set; }
 }
